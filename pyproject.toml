@@ -1,0 +1,13 @@
+[project]
+name = "hello-world"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiohttp>=3.13.2",
+    "anthropic>=0.75.0",
+    "certifi>=2025.11.12",
+    "claude-agent-sdk>=0.1.18",
+    "claude-code-sdk>=0.0.25",
+]
